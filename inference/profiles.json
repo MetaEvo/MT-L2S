@@ -1,0 +1,17 @@
+{
+  "common_args": ["--eval_only", "--problem", "mtvrp", "--method", "remove_reinsert", "--k", "2", "--decoder_context", "--init_val_met", "greedy", "--seed", "6666", "--val_m", "5", "--stall_limit", "10", "--zeta", "0.01", "--no_DDP", "--no_tb", "--no_saving", "--no_detailed_log"],
+  "sizes": {
+    "50": {"dummy_rate": 0.7, "best_reset_limit": 0},
+    "100": {"dummy_rate": 0.5, "best_reset_limit": 200}
+  },
+  "val": {
+    "rows_per_variant": 128, "batch_size": 2048, "read_steps": [2000],
+    "inputs": {"50": "aggregate", "100": "aggregate"},
+    "references": ["validation-references/data/{variant}/val/{n}_sol_pyvrp.npz", "validation-references/data/{variant}/val/{n}_sol_ortools.npz"]
+  },
+  "test": {
+    "rows_per_variant": 1000, "batch_size": 1000, "read_steps": [1000, 5000, 10000, 20000],
+    "inputs": {"50": "aggregate", "100": "per_variant"},
+    "pyvrp_reference_id": "R-{n}-test-{variant}"
+  }
+}

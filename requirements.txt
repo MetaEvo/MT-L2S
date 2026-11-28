@@ -1,0 +1,6 @@
+# Default CUDA environment: Linux x86_64, CPython 3.11.
+# Official PyTorch 2.1.1+cu121 wheel; fail rather than substitute CPU-only Torch.
+torch @ https://download-r2.pytorch.org/whl/cu121/torch-2.1.1%2Bcu121-cp311-cp311-linux_x86_64.whl#sha256=83bfe1134dfa8ab86553c15da5dffa190a86d822afafe8ea6de1169c10d971aa
+numpy==1.23.5
+tqdm==4.67.3
+packaging==26.3

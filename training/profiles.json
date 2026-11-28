@@ -1,0 +1,18 @@
+{
+  "common": {
+    "problem": "vrp", "method": "remove_reinsert", "k": 2, "decoder_context": true,
+    "pos_embedder": "DACT", "embedding_dim": 128, "hidden_dim": 512, "n_encode_layers": 3,
+    "actor_head_num": 4, "critic_head_num": 4, "normalization": "layer", "v_range": 6.0,
+    "seed": 6666, "optimizer": "adam", "lr_model": 0.00008, "lr_critic": 0.00002, "lr_decay": 0.985,
+    "gamma": 0.999, "eps_clip": 0.1, "K_epochs": 3, "n_step": 5, "T_train": 250,
+    "batch_size": 512, "epoch_size": 10240, "epoch_start": 0, "regular_weight": 0.05, "bonus_weight": 0.05,
+    "zeta": 0.01, "c_epsilon_weight": 1.0, "b_epsilon_weight": 1.0, "l_epsilon_weight": 1.0, "tw_epsilon_weight": 1.0,
+    "val_size": 2048, "val_batch_size": 128, "val_m": 1, "stall_limit": 0, "best_reset_limit": 0, "T_max": 1000,
+    "checkpoint_epochs": 1, "compile_model": true, "compile_mode": "max-autotune",
+    "no_DDP": true, "no_tb": true, "no_detailed_log": true
+  },
+  "sizes": {
+    "50": {"graph_size": 50, "dummy_rate": 0.7, "init_val_met": "random", "warm_up": 0.5, "max_grad_norm": 0.0, "epoch_end": 250, "log_step": 75},
+    "100": {"graph_size": 100, "dummy_rate": 0.5, "init_val_met": "greedy", "warm_up": 2.0, "max_grad_norm": 1.0, "epoch_end": 401, "log_step": 5}
+  }
+}

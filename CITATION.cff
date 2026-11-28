@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use MT-L2S in research, please cite the paper below."
+type: software
+title: "MT-L2S"
+authors:
+  - family-names: Ding
+    given-names: Jiayuan
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective"
+  authors:
+    - family-names: Ding
+      given-names: Jiayuan
+    - family-names: Bi
+      given-names: Jieyi
+    - family-names: Ma
+      given-names: Yining
+    - family-names: Cao
+      given-names: Zhiguang
+    - family-names: Gong
+      given-names: Yue-Jiao
+  conference:
+    name: "SIGKDD 2027 Research Track"
+  year: 2027
+  url: "https://openreview.net/forum?id=G0neqyt8zh"
